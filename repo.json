@@ -1,0 +1,8 @@
+{
+    "name": "My Custom Tamil Repository",
+    "description": "Custom repository containing 1tamilmv.lc provider",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/jhonmiachel7780/tamil/main/plugins.json"
+    ]
+}

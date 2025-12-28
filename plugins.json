@@ -1,0 +1,17 @@
+[
+    {
+        "name": "1TamilMV",
+        "internalName": "TamilMVProvider",
+        "description": "1TamilMV Provider for Cloudstream 3",
+        "url": "https://raw.githubusercontent.com/jhonmiachel7780/tamil/main/1TamilMV.cs3",
+        "authors": [
+            "Antigravity"
+        ],
+        "language": "ta",
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 1,
+        "iconUrl": ""
+    }
+]
